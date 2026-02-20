@@ -1,0 +1,99 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Privacy Policy - Skribble</title>
+    <style>
+        body {
+            font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+            line-height: 1.6;
+            color: #333;
+            max-width: 800px;
+            margin: 0 auto;
+            padding: 20px;
+            background-color: #f9f9f9;
+        }
+        .container {
+            background-color: #ffffff;
+            padding: 40px;
+            border-radius: 8px;
+            box-shadow: 0 4px 6px rgba(0,0,0,0.1);
+        }
+        h1 {
+            color: #2c3e50;
+            border-bottom: 2px solid #eee;
+            padding-bottom: 10px;
+        }
+        h2 {
+            color: #34495e;
+            margin-top: 30px;
+        }
+        p {
+            margin-bottom: 15px;
+        }
+        ul {
+            margin-bottom: 20px;
+        }
+        li {
+            margin-bottom: 8px;
+        }
+        a {
+            color: #3498db;
+            text-decoration: none;
+        }
+        a:hover {
+            text-decoration: underline;
+        }
+        .last-updated {
+            color: #7f8c8d;
+            font-style: italic;
+            margin-bottom: 30px;
+        }
+    </style>
+</head>
+<body>
+    <div class="container">
+        <h1>Privacy Policy for Skribble</h1>
+        <p class="last-updated">Last Updated: February 20, 2026</p>
+
+        <p><strong>Pengwings</strong> ("we," "us," or "our") operates the Skribble mobile application (the "App"). We are committed to protecting your privacy and providing transparency about the data we collect and how it is used.</p>
+
+        <p>By using the App, you agree to the collection and use of information in accordance with this policy.</p>
+
+        <h2>1. Information Collection and Use</h2>
+        
+        <h3>Personal Data</h3>
+        <p>We do not require you to create an account or provide personally identifiable information (such as your name or email address) to play the game. However, if you contact us for support, we may collect the information you provide to resolve your inquiry.</p>
+
+        <h3>Data Collected Automatically</h3>
+        <p>To provide and improve our service, we collect certain information automatically:</p>
+        <ul>
+            <li><strong>Device Information:</strong> Device model, operating system version, and unique device identifiers (such as Android ID).</li>
+            <li><strong>Usage Data:</strong> Statistics on gameplay, features used, and crash reports.</li>
+            <li><strong>Advertising ID:</strong> We use Google's Advertising ID to serve ads and analyze their performance.</li>
+        </ul>
+
+        <h2>2. Third-Party Services</h2>
+        <p>The App uses third-party services that may collect information used to identify you or secure the game's functionality.</p>
+        <ul>
+            <li><strong>Google Play Services:</strong> Used for core app functionality and updates. <a href="https://policies.google.com/privacy" target="_blank">Google Privacy Policy</a></li>
+            <li><strong>AdMob:</strong> Used to serve advertisements. AdMob may collect and use your data (like your Advertising ID and IP address) to personalize ads and analyze engagement. You can manage your ad preferences in your device's Google Account settings. <a href="https://support.google.com/admob/answer/6128543" target="_blank">AdMob Privacy Details</a></li>
+            <li><strong>Socket.IO:</strong> Used for real-time multiplayer game communication. Information transmitted via Socket.IO (like drawings and chat messages) is transmitted securely and is only used temporarily to synchronize gameplay between active players. We do not permanently store this gameplay data.</li>
+        </ul>
+
+        <h2>3. Children's Privacy</h2>
+        <p>Our App is not explicitly directed at children under the age of 13. We do not knowingly collect personally identifiable information from children under 13. If you are a parent or guardian and you are aware that your child has provided us with personal data, please contact us immediately so that we can take necessary action to remove the data.</p>
+
+        <h2>4. Data Security</h2>
+        <p>We value your trust in providing us your information. We use industry-standard security measures (such as encrypted connections) to protect your data during transmission and gameplay. However, please remember that no method of transmission over the internet or method of electronic storage is 100% secure, and we cannot guarantee its absolute security.</p>
+
+        <h2>5. Changes to This Privacy Policy</h2>
+        <p>We may update our Privacy Policy from time to time. We will notify you of any changes by posting the new Privacy Policy on this page. You are advised to review this policy periodically for any changes. Changes are effective when they are posted on this page.</p>
+
+        <h2>6. Contact Us</h2>
+        <p>If you have any questions, concerns, or suggestions about our Privacy Policy, do not hesitate to contact us at:</p>
+        <p><strong>Email:</strong> <a href="mailto:pengwingsdev@gmail.com">pengwingsdev@gmail.com</a></p>
+    </div>
+</body>
+</html>
